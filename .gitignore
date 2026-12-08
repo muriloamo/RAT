@@ -1,0 +1,12 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.html
+*.htm
+*.zip
+RAT_*.pdf
+RATs_*.pdf
+.DS_Store
+Thumbs.db
